@@ -1,0 +1,152 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: hsl(13, 31%, 94%);
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: "Red Hat Text", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.Main-Container{
+    margin: 3.7rem 4rem;
+    display: flex;
+    flex-direction: row;
+    /* min-height: 100vh;
+    justify-content: center;
+    align-items: center; */
+    
+}
+
+.left-box{
+    width: 68%;
+
+}
+
+
+#page_heading{
+    display: inline;
+}
+
+.grid{
+    margin-top: 15px;
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-rows: 200px; */
+    /* column-gap: 15px; */
+    gap: 20px;
+    /* grid-auto-rows: auto; */
+}
+
+p{
+    font-size: 14px;
+    font-weight: 500;
+    color: hsl(12, 20%, 44%);
+}
+
+.list{
+    list-style: none;
+    margin-left: -2.4rem;
+    margin-top: -1rem;
+}
+
+li{
+    margin: 5px;
+}
+
+.product-img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.foodItem-img{
+    width: 98%;
+    height: 98%;
+    border-radius: 9px;
+}
+.type{
+    color: hsl(12, 20%, 44%);
+    font-size: 16px;
+    font-weight: 450;
+}
+
+.name{
+    color: hsl(14, 65%, 9%);
+    font-size: 16px;
+    font-weight: 700;
+}
+.price{
+    color: hsl(14, 86%, 42%);
+    font-weight: 600;
+}
+
+.cart-btn{
+  align-items: center;
+  background-color: hsl(20, 50%, 98%);
+  border: 1.3px solid hsl(12, 20%, 44%);
+  border-radius: 100px;
+  box-sizing: border-box;
+  color: hsl(14, 65%, 9%);
+  cursor: pointer;
+  display: inline-flex;
+  /* font-family: -apple-system, system-ui, system-ui, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif; */
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 20px;
+  max-width: 480px;
+  min-height: 40px;
+  min-width: 0px;
+  overflow: hidden;
+  padding: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+  touch-action: manipulation;
+  transition: background-color 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s, box-shadow 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s, color 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s;
+  user-select: none;
+  -webkit-user-select: none;
+  vertical-align: middle;
+  position: relative;
+  top: -20px;
+  left: 40px
+}
+
+.cart-btn:hover,
+.cart-btn:focus { 
+  background-color: hsl(14, 86%, 42%);
+  color: hsl(20, 50%, 98%);
+}
+
+
+.right-box{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+}
+
+.hero-container{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    background-color: hsl(20, 50%, 98%);
+    border-radius: 15px;
+    /* height: 40%; */
+}
+
+.Your-Cart{
+    color: hsl(14, 86%, 42%);
+}

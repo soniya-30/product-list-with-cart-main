@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+</head>
+<body>
+
+  <div class="Main-Container">
+    <div class="left-box">
+        <h1 id="page_heading">Desserts</h1>
+        <div class="grid">
+          <div class="product" id="1">
+            <div class="product-img">
+              <img src="./assets/images/image-waffle-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn" id="first">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Waffle</li>
+              <li class="name">Waffle with Berries</li>
+              <li class="price">$6.50</li>
+            </ul>
+            <!-- <p>Waffle</p>
+            <h4></h4>
+            <h4>6.50</h4> -->
+          </div>
+
+          <div class="product" id="2">
+            <div class="product-img">
+              <img src="./assets/images/image-creme-brulee-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Crème Brûlée</li>
+              <li class="name">Vanilla Bean Crème Brûlée</li>
+              <li class="price">$7.00</li>
+            </ul>
+            
+          </div>
+
+          <div class="product" id="3">
+            <div class="product-img">
+              <img src="./assets/images/image-macaron-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Macaron</li>
+              <li class="name">Macaron Mix of Five</li>
+              <li class="price">$8.00</li>
+            </ul>
+          
+          </div>
+
+          <div class="product" id="4">
+            <div class="product-img">
+              <img src="./assets/images/image-tiramisu-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Tiramisu</li>
+              <li class="name">Classic Tiramisu</li>
+              <li class="price">$5.50</li>
+            </ul>
+            
+          </div>
+
+          <div class="product" id="5">
+            <div class="product-img">
+              <img src="./assets/images/image-baklava-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Baklava</li>
+              <li class="name">Pistachio Baklava</li>
+              <li class="price">$4.00</li>
+            </ul>
+            
+          </div>
+
+          <div class="product" id="6">
+            <div class="product-img">
+              <img src="./assets/images/image-meringue-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Pie</li>
+              <li class="name">Lemon Meringue Pie</li>
+              <li class="price">$5.00</li>
+            </ul>
+            
+          </div>
+
+          <div class="product" id="7">
+            <div class="product-img">
+              <img src="./assets/images/image-cake-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Cake</li>
+              <li class="name">Red Velvet Cake</li>
+              <li class="price">$4.50</li>
+            </ul>
+          </div>
+
+          <div class="product" id="8">
+            <div class="product-img">
+              <img src="./assets/images/image-brownie-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Brownie</li>
+              <li class="name">Salted Caramel Brownie</li>
+              <li class="price">$4.50</li>
+            </ul>
+            
+          </div>
+
+          <div class="product" id="9">
+            <div class="product-img">
+              <img src="./assets/images/image-panna-cotta-desktop.jpg" alt="waffle" class="foodItem-img">
+            </div>
+            <button class="cart-btn">
+              <img src="./assets/images/icon-add-to-cart.svg">
+              Add to Cart</button>
+            <ul class="list">
+              <li class="type">Panna Cotta</li>
+              <li class="name">Vanilla Panna Cotta</li>
+              <li class="price">$6.50</li>
+            </ul>
+
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="right-box">
+        <div class="hero-container">
+          <div id="cart-items"></div>
+          <h3 class="Your-Cart">Your Cart (<span id="cart-count">0</span>)</h3>
+          <div class="empty-cart">
+            <img src="./assets/images/illustration-empty-cart.svg" alt="empty-cart-illustration">
+          </div>
+
+          <p>Your added items will appear here</p>
+
+          <!-- <button>
+              <img src="./assets/images/icon-increment-quantity.svg">
+              <img src="./assets/images/icon-decrement-quantity.svg">
+          </button> -->
+
+          <!-- <button >Confirm Order</button> -->
+        </div>
+        
+      </div>
+  </div>
+
+
+
+
+
+  
+
+  
+  <script src="script.js"></script>
+
+  <!-- Your Cart  -->
+  <!-- (Quantity) -->
+  <!-- Your added items will appear here -->
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+
+
+  
+</body>
+</html>
